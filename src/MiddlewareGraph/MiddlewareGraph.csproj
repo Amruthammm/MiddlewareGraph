@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net7.0</TargetFrameworks>
+    <!-- Change to net8.0;net9.0 for NuGet publishing when .NET 8+ SDK is available -->
+    <RootNamespace>MiddlewareGraph</RootNamespace>
+    <AssemblyName>MiddlewareGraph</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+
+    <!-- NuGet Package Metadata -->
+    <PackageId>MiddlewareGraph</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Tejas</Authors>
+    <Description>ASP.NET Core Middleware Pipeline Visualizer and Inspector. Introspect, debug, test, and validate your middleware pipeline with zero external dependencies.</Description>
+    <PackageTags>aspnetcore;middleware;pipeline;visualizer;inspector;debugging;testing;diagnostics</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryType>git</RepositoryType>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
