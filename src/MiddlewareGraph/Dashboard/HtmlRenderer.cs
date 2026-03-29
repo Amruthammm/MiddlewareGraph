@@ -71,7 +71,7 @@ internal static class HtmlRenderer
         // Footer
         sb.AppendLine("<footer>");
         sb.AppendLine($"<p>Generated at {DateTime.UtcNow:yyyy-MM-dd HH:mm:ss} UTC | {pipeline.Count} middleware registered</p>");
-        sb.AppendLine("<p>MiddlewareGraph v1.0.0 | <a href=\"https://github.com/tejas/MiddlewareGraph\">GitHub</a></p>");
+        sb.AppendLine("<p>MiddlewareGraph v1.0.0 | <a href=\"https://github.com/Amruthammm/MiddlewareGraph\">GitHub</a></p>");
         sb.AppendLine("</footer>");
 
         sb.AppendLine("</body>");
